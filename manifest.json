@@ -1,13 +1,13 @@
 {
-  "name": "Rajeev Life Tracker",
-  "short_name": "RajeevTracker",
-  "description": "Personal command centre for daily tasks, monthly finances, and the 26-week Azure + IAM career roadmap.",
+  "name": "Rajeev | Azure & IAM",
+  "short_name": "Rajeev2027",
+  "description": "Rajeev's Azure and IAM career roadmap, practical labs and portfolio.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#07090d",
-  "theme_color": "#07090d",
+  "background_color": "#080b12",
+  "theme_color": "#080b12",
   "lang": "en-IN",
   "categories": ["productivity", "finance", "education"],
   "icons": [

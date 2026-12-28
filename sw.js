@@ -1,10 +1,9 @@
-// Rajeev Life Tracker - Offline Service Worker
-const CACHE_NAME = 'rajeev-life-tracker-v3';
+// Rajeev Portfolio - Offline Service Worker
+const CACHE_NAME = 'rajeev-portfolio-v1';
 const ASSETS = [
   './',
   './index.html',
   './styles.css',
-  './data.js',
   './app.js',
   './manifest.json',
   './icon.svg',
